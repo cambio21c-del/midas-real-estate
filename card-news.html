@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>카드뉴스생성기 | 마이다스부동산중개법인</title><meta name="description" content="한 가지 주제를 표지와 본문 카드로 구성합니다. 완성된 카드를 인스타그램용 세로 PNG로 저장하세요.">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="studio.css">
+<script defer src="site.js"></script><script type="module" src="cards.js"></script></head><body>
+<a class="skip" href="#main">본문으로 이동</a>
+<header class="masthead"><div class="wrap bar">
+  <a class="identity" href="index.html"><strong>(주)마이다스부동산중개법인</strong> <span>강남 사무실</span><small>상가·사무실 임대와 매매</small></a>
+  <nav aria-label="주 메뉴"><a href="index.html#profile">담당 이사 소개</a><a href="index.html#listings">추천 매물</a><a href="index.html#consulting">상담 분야</a><a href="index.html#visit">오시는 길</a><a href="blog-studio.html">블로그스튜디오</a><a href="card-news.html" aria-current="page">카드뉴스생성기</a></nav>
+  <div class="hotline"><button type="button" class="contact-action headcta"><span>상담 문의</span> 010-5491-1594</button><img src="assets/jin-bogyeong-original.png" alt="" width="32" height="32"></div>
+</div></header>
+<main class="studio wrap" id="main"><div class="studio-intro"><h1>카드뉴스생성기</h1><p>한 가지 주제를 표지와 본문 카드로 구성합니다. 완성된 카드를 인스타그램용 세로 PNG로 저장하세요.</p></div>
+<div class="studio-grid"><form id="composer" class="composer"><label for="topic">어떤 주제로 만들까요?</label>
+<input id="topic" name="topic" type="text" required maxlength="90" placeholder="예: 강남 사무실 이전 체크리스트">
+<div class="suggestions" aria-label="추천 주제"><button type="button">사무실 이전</button><button type="button">카페 창업</button><button type="button">상가 관리비</button></div>
+<details><summary>포함할 내용 추가</summary><label for="notes">핵심 내용 <small>(선택)</small></label><textarea id="notes" rows="4" maxlength="1200" placeholder="직접 확인한 정보나 꼭 넣고 싶은 내용을 한 줄씩 입력하세요."></textarea></details>
+<label for="palette">카드 색상</label><select id="palette"><option value="wine">마이다스 버건디</option><option value="forest">포레스트 그린</option><option value="ink">미드나이트 블루</option></select><button id="generate" class="button dark" type="submit">카드뉴스 만들기</button>
+<p class="subtle">관련 상담 자료를 활용하며, 일반 주제는 한국어 위키백과에서 검색합니다.</p><p id="status" role="status"></p></form>
+<section class="preview" aria-label="미리보기"><div class="result-heading"><h2>미리보기</h2><span id="preview-label">예시 · 사무실 이전</span></div><div id="deck" class="deck"></div><div id="card-tools" hidden><button type="button" class="button dark" id="save-all">전체 PNG 받기 (.zip)</button><p class="subtle">1080 × 1350 px · 4:5 세로형</p></div></section></div>
+</main><footer><div class="wrap"><div class="footgrid"><div><b>(주)마이다스부동산중개법인</b><p>서울특별시 강남구 봉은사로 327, 궁도빌딩 1층</p></div><div><small>진보경 이사 직통 상담</small><a class="footphone" href="tel:01054911594">010-5491-1594</a></div></div>
+  <p class="legal">대표이사 박재현 · 중개사무소 등록번호 9250-10238 · 사업자등록번호 211-88-48413</p>
+  <div class="footerlinks"><a href="guide.html">계약·정산 안내</a><a href="faq.html">자주 묻는 질문</a><a href="https://midasreal.com/">회사 홈페이지</a><a href="https://blog.naver.com/insight_master">리얼티인사이트 블로그</a></div>
+</div></footer>
+<dialog id="contact" aria-label="진보경 이사 상담"><button id="close-contact" aria-label="상담 안내 닫기">×</button><h2>진보경 이사 상담</h2><p>업종, 희망 지역, 예산, 입주 희망일을 알려주세요. 관심 매물이 있다면 매물번호도 함께 말씀해 주세요.</p><a class="phone" href="tel:01054911594">010-5491-1594</a><a class="button filled" href="tel:01054911594">전화 걸기</a><p>강남 사무실 <a href="tel:025147777">02-514-7777</a></p></dialog>
+</body></html>

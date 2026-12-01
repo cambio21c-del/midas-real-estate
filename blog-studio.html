@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>블로그스튜디오 | 마이다스부동산중개법인</title><meta name="description" content="주제를 입력하면 제목과 본문을 구성합니다. 완성한 글은 홈페이지 블로그에 발행할 수 있습니다.">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="studio.css">
+<script defer src="site.js"></script><script type="module" src="blog.js"></script></head><body>
+<a class="skip" href="#main">본문으로 이동</a>
+<header class="masthead"><div class="wrap bar">
+  <a class="identity" href="index.html"><strong>(주)마이다스부동산중개법인</strong> <span>강남 사무실</span><small>상가·사무실 임대와 매매</small></a>
+  <nav aria-label="주 메뉴"><a href="index.html#profile">담당 이사 소개</a><a href="index.html#listings">추천 매물</a><a href="index.html#consulting">상담 분야</a><a href="index.html#visit">오시는 길</a><a href="blog-studio.html" aria-current="page">블로그스튜디오</a><a href="card-news.html">카드뉴스생성기</a></nav>
+  <div class="hotline"><button type="button" class="contact-action headcta"><span>상담 문의</span> 010-5491-1594</button><img src="assets/jin-bogyeong-original.png" alt="" width="32" height="32"></div>
+</div></header>
+<main class="studio wrap" id="main"><div class="studio-intro"><h1>블로그스튜디오</h1><p>주제를 입력하면 제목과 본문을 구성합니다. 완성한 글은 홈페이지 블로그에 발행할 수 있습니다.</p></div>
+<div class="studio-grid"><form id="composer" class="composer"><label for="topic">어떤 주제로 만들까요?</label>
+<input id="topic" name="topic" type="text" required maxlength="90" placeholder="예: 강남 사무실 이전 체크리스트">
+<div class="suggestions" aria-label="추천 주제"><button type="button">사무실 이전</button><button type="button">카페 창업</button><button type="button">상가 관리비</button></div>
+<details><summary>포함할 내용 추가</summary><label for="notes">핵심 내용 <small>(선택)</small></label><textarea id="notes" rows="4" maxlength="1200" placeholder="직접 확인한 정보나 꼭 넣고 싶은 내용을 한 줄씩 입력하세요."></textarea></details>
+<details class="connection"><summary>운영자 발행 연결</summary><p>이 탭에서 바로 발행하려면 <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">GitHub 토큰 만들기</a>에서 운영자 계정의 <b>midas-real-estate</b> 저장소를 선택하고 <b>Issues → Read and write</b> 권한을 지정하세요. 토큰은 이 탭에서만 사용합니다.</p><p>토큰 없이 발행할 때는 글을 만든 뒤 GitHub 확인 화면에서 <b>Create</b>를 누르세요.</p><label for="publisher-key">운영자 토큰</label><input id="publisher-key" type="password" autocomplete="off" spellcheck="false"></details><button id="generate" class="button dark" type="submit">블로그 글 만들기</button>
+<button class="button pale" type="submit" id="generate-publish">자동 작성·발행</button>
+<p class="subtle">관련 상담 자료를 활용하며, 일반 주제는 한국어 위키백과에서 검색합니다.</p><p id="status" role="status"></p></form>
+<section class="preview" aria-label="미리보기"><div class="result-heading"><h2>미리보기</h2><span id="preview-label">예시 · 사무실 이전</span></div><div class="paper" id="paper"></div><div id="publish-actions" hidden><button type="button" class="button dark" id="publish">홈페이지 블로그에 발행</button><span id="publish-status" role="status"></span></div></section></div>
+<section class="archive"><div class="result-heading"><h2>발행한 글</h2><button class="text-button" id="refresh" type="button">새로고침</button></div><div id="posts" aria-live="polite"></div></section></main><footer><div class="wrap"><div class="footgrid"><div><b>(주)마이다스부동산중개법인</b><p>서울특별시 강남구 봉은사로 327, 궁도빌딩 1층</p></div><div><small>진보경 이사 직통 상담</small><a class="footphone" href="tel:01054911594">010-5491-1594</a></div></div>
+  <p class="legal">대표이사 박재현 · 중개사무소 등록번호 9250-10238 · 사업자등록번호 211-88-48413</p>
+  <div class="footerlinks"><a href="guide.html">계약·정산 안내</a><a href="faq.html">자주 묻는 질문</a><a href="https://midasreal.com/">회사 홈페이지</a><a href="https://blog.naver.com/insight_master">리얼티인사이트 블로그</a></div>
+</div></footer>
+<dialog id="contact" aria-label="진보경 이사 상담"><button id="close-contact" aria-label="상담 안내 닫기">×</button><h2>진보경 이사 상담</h2><p>업종, 희망 지역, 예산, 입주 희망일을 알려주세요. 관심 매물이 있다면 매물번호도 함께 말씀해 주세요.</p><a class="phone" href="tel:01054911594">010-5491-1594</a><a class="button filled" href="tel:01054911594">전화 걸기</a><p>강남 사무실 <a href="tel:025147777">02-514-7777</a></p></dialog>
+</body></html>
